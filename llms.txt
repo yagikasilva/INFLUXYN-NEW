@@ -31,3 +31,11 @@ Contact: yagiinfluxsolutions@gmail.com, +94 75 034 8396
 - [How to Choose a Web Developer in Sri Lanka: 8 Questions to Ask](https://influxyn.com/blog/choose-web-developer-sri-lanka/)
 - [Online Store Checklist: What You Need Before Selling in Sri Lanka](https://influxyn.com/blog/online-store-checklist-sri-lanka/)
 - [AI Automation for Small Businesses: 6 Tasks You Can Automate Today](https://influxyn.com/blog/ai-automation-small-business-sri-lanka/)
+
+## Featured projects
+- [Studio Amoor](https://studioamoor.com/): A creative studio website showcasing photography, productions, event services and party products.
+- [K&D Group of Companies](https://kanddgroup.lk/): A corporate website presenting K&D Group of Companies, its business profile and company information.
+- [Deep Sri Lanka](https://deepsrilanka.com/): A travel-focused website showcasing Sri Lanka, its destinations and experiences.
+- [Eco Creation](https://ecocreational.com/): A digital presence for sustainable products and eco-conscious solutions.
+- [Airdrops.lk](https://airdrops.lk/): An online store featuring premium caps and phone covers with an easy shopping experience.
+- [K&D Phone Book](https://kdphonebook.netlify.app/): A digital phone directory designed to make organisational contacts easier to organise and find.
