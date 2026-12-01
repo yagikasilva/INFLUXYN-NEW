@@ -1,4 +1,4 @@
-SITE="https://influxyn.online"
+SITE="https://influxyn.com"
 NAME="INFLUXYN"
 LEGAL="YAGI Influx Solutions"
 PHONE="+94 75 034 8396"; TEL="+94750348396"
@@ -68,14 +68,14 @@ DEMOS=[
 ]
 PLANS=[
 ("Basic","Perfect for small businesses",15000,45,["1–3 page website","Responsive design","Basic SEO setup","Free hosting & domain","Contact form","1 month support"],["Custom design","E-commerce"],False),
-("Professional","For growing businesses",25000,80,["5–10 page website","Custom design","Advanced SEO","Free hosting & domain","Blog integration","Social media integration","3 months support","Analytics setup"],["E-commerce"],True),
-("Business","Complete business solution",40000,125,["Unlimited pages","Custom design","Advanced SEO package","E-commerce up to 50 products","Payment gateway integration","6 months support","Priority support","Monthly maintenance"],[],False),
-("Enterprise","Custom large-scale solutions",80000,250,["Unlimited everything","Premium custom design","Enterprise SEO","Unlimited e-commerce / multi-vendor marketplace","12 months support","Dedicated manager","Custom development","SLA guarantee"],[],False),
+("Professional","For growing businesses",35000,105,["5–10 page website","Custom design","Advanced SEO","Free hosting & domain","Blog integration","Social media integration","3 months support","Analytics setup"],["E-commerce"],True),
+("Business","Complete business solution",80000,240,["Unlimited pages","Custom design","Advanced SEO package","E-commerce up to 50 products","Payment gateway integration","6 months support","Priority support","Monthly maintenance"],[],False),
+("Enterprise","Custom large-scale solutions",120000,360,["Unlimited everything","Premium custom design","Enterprise SEO","Unlimited e-commerce / multi-vendor marketplace","12 months support","Dedicated manager","Custom development","SLA guarantee"],[],False),
 ]
 ADDONS=[("AI Chatbot","$15 / month","24/7 automated customer support with AI-powered responses."),("Video Production","$30 / video","Promotional video for your homepage or social media."),("Brand Identity Package","$20 one-time","Logo design, colour palette and brand guidelines."),("Advanced SEO Package","$25 / month","Ongoing SEO optimisation and monthly performance reports."),("Email Marketing Setup","$20 one-time","Newsletter signup integration and email automation setup."),("Security Hardening","$15 / month","Advanced security measures and regular malware scanning.")]
 FAQS=[
 ("How quickly can you start my project?","We typically start within 3–5 business days after the initial consultation and agreement."),
-("How much does a website cost in Sri Lanka with INFLUXYN?","Plans start at Rs. 15,000 (about $45) for a Basic site, Rs. 25,000 for Professional, Rs. 40,000 for Business with e-commerce and Rs. 80,000 for Enterprise. The price shown is the price for the full build with no hidden setup fees."),
+("How much does a website cost in Sri Lanka with INFLUXYN?","Plans start at Rs. 15,000 (about $45) for a Basic site, Rs. 35,000 for Professional, Rs. 80,000 for Business with e-commerce and Rs. 120,000 for Enterprise. The price shown is the price for the full build with no hidden setup fees."),
 ("Do you work with international clients?","Yes. We work with clients worldwide by email, video call and messaging."),
 ("What is your typical project timeline?","Basic websites 3–5 days, Professional 1–2 weeks, Business and e-commerce 2–4 weeks."),
 ("Do you offer ongoing maintenance?","Yes. Monthly maintenance covers updates, backups, security monitoring and support."),
@@ -93,7 +93,7 @@ POSTS=[
 dict(slug="website-cost-sri-lanka",title="How Much Does a Website Cost in Sri Lanka in 2026?",desc="A practical guide to website pricing in Sri Lanka: what affects the cost, typical price ranges by website type, and what to check before you hire a developer.",date="2026-09-15",read=5,
  body=[("p","Website prices in Sri Lanka vary widely, from a few thousand rupees for a template page to several hundred thousand for a custom platform. Knowing what drives the cost helps you compare quotes fairly."),
  ("h","What changes the price"),("p","The main factors are the number of pages, whether you need custom design instead of a template, e-commerce features, integrations such as payment gateways or booking, and how much SEO work is included. Support and maintenance after launch also matter."),
- ("h","Typical ranges by website type"),("ul",["A 1–3 page business site: roughly Rs. 15,000 and up.","A 5–10 page company site with blog and analytics: roughly Rs. 25,000 and up.","A site with an online store and payment gateway: roughly Rs. 40,000 and up.","A large custom platform or marketplace: roughly Rs. 80,000 and up."]),
+ ("h","Typical ranges by website type"),("ul",["A 1–3 page business site: roughly Rs. 15,000 and up.","A 5–10 page company site with blog and analytics: roughly Rs. 35,000 and up.","A site with an online store and payment gateway: roughly Rs. 80,000 and up.","A large custom platform or marketplace: roughly Rs. 120,000 and up."]),
  ("p","These are the starting prices for INFLUXYN packages. Your quote depends on scope, so request a custom quote for anything unusual."),
  ("h","What to check before you hire"),("ul",["Is hosting and a domain included, and for how long?","Is the site mobile-friendly and SEO-ready, with titles, descriptions and a sitemap?","How many months of support are included?","Who owns the design and code once you have paid?"]),
  ("p","Ask for a written scope. A transparent price with no hidden setup fees is easier to compare than a low headline number with paid extras.")]),

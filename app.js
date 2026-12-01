@@ -45,7 +45,7 @@ var up=d.createElement('button');up.type='button';up.className='to-top';up.setAt
 function ts(){up.classList.toggle('show',(window.pageYOffset||d.documentElement.scrollTop)>400)}addEventListener('scroll',ts,{passive:true});ts();
 up.onclick=function(){var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;window.scrollTo({top:0,behavior:rm?'auto':'smooth'})};
 var fab=d.querySelector('.cta-fab');if(!fab)return;
-var demos=['Online Invitations','QueueFlow','Restaurant Ordering','Event Photo Sharing'],plans=['Not sure yet','Basic (Rs. 15,000)','Professional (Rs. 25,000)','Business (Rs. 40,000)','Enterprise (Rs. 80,000)'];
+var demos=['Online Invitations','QueueFlow','Restaurant Ordering','Event Photo Sharing'],plans=['Not sure yet','Basic (Rs. 15,000)','Professional (Rs. 35,000)','Business (Rs. 80,000)','Enterprise (Rs. 120,000)'];
 var mode='web',edited=false;
 var pop=d.createElement('div');pop.className='wa-pop';pop.id='waPop';pop.setAttribute('role','dialog');pop.setAttribute('aria-label','Chat with INFLUXYN on WhatsApp');
 pop.innerHTML='<div class="wa-head"><span class="wa-ic"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span><div><b>INFLUXYN</b><span>Typically replies within 24 hours</span></div><button type="button" id="waClose" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>'
@@ -54,8 +54,8 @@ pop.innerHTML='<div class="wa-head"><span class="wa-ic"><i class="fa-brands fa-w
 +'<button type="button" class="wa-send" id="waSend"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>Send on WhatsApp</button></div>';
 b.appendChild(pop);
 var sel=pop.querySelector('#waSel'),msg=pop.querySelector('#waMsg'),selL=pop.querySelector('#waSelL');
-function build(){var v=sel.value;if(mode==='web'){return 'Hi INFLUXYN, I found your website (influxyn.online) and I would like to develop a website for my business.'+(v&&v.indexOf('Not sure')!==0?' I am interested in the '+v+' plan.':'')+' Could you please share the details and a free quote?'}
-return 'Hi INFLUXYN, I saw your live demos on influxyn.online and I would like to request a demo of '+v+'. Could you please arrange it?'}
+function build(){var v=sel.value;if(mode==='web'){return 'Hi INFLUXYN, I found your website (influxyn.com) and I would like to develop a website for my business.'+(v&&v.indexOf('Not sure')!==0?' I am interested in the '+v+' plan.':'')+' Could you please share the details and a free quote?'}
+return 'Hi INFLUXYN, I saw your live demos on influxyn.com and I would like to request a demo of '+v+'. Could you please arrange it?'}
 function fill(){var list=mode==='web'?plans:demos;selL.textContent=mode==='web'?'Plan':'Which demo?';sel.innerHTML=list.map(function(x){return '<option>'+x+'</option>'}).join('');msg.value=build();edited=false}
 fill();
 pop.querySelectorAll('[data-m]').forEach(function(x){x.onclick=function(){mode=x.dataset.m;pop.querySelectorAll('[data-m]').forEach(function(y){y.classList.toggle('on',y===x)});fill()}});

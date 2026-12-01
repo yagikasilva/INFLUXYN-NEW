@@ -8,4 +8,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://influxyn.online/sitemap.xml
+Sitemap: https://influxyn.com/sitemap.xml
