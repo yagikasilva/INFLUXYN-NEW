@@ -69,3 +69,74 @@ d.addEventListener('click',function(e){if(pop.classList.contains('open')&&!pop.c
 pop.querySelector('#waSend').onclick=function(){var t=msg.value.trim()||build();window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(t),'_blank','noopener');open(false)};
 })();
 })();
+
+/* Mobile footer link accordions — desktop footer stays expanded */
+(function () {
+  'use strict';
+  var footerNavs = document.querySelectorAll('.site-footer .footer-main nav');
+  if (!footerNavs.length) return;
+
+  footerNavs.forEach(function (nav, index) {
+    var heading = nav.querySelector('h4');
+    if (!heading || nav.querySelector('.footer-accordion-trigger')) return;
+
+    var trigger = document.createElement('button');
+    trigger.type = 'button';
+    trigger.className = 'footer-accordion-trigger';
+    trigger.innerHTML = '<span>' + heading.textContent.trim() + '</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i>';
+    trigger.setAttribute('aria-expanded', 'false');
+    trigger.setAttribute('aria-controls', 'footer-links-' + index);
+    heading.replaceWith(trigger);
+
+    var panel = document.createElement('div');
+    panel.className = 'footer-accordion-panel';
+    panel.id = 'footer-links-' + index;
+    while (trigger.nextSibling) panel.appendChild(trigger.nextSibling);
+    nav.appendChild(panel);
+
+    trigger.addEventListener('click', function () {
+      if (window.matchMedia('(max-width: 700px)').matches) {
+        var isOpen = nav.classList.toggle('is-open');
+        trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      }
+    });
+  });
+
+  function syncFooterAccordions() {
+    var mobile = window.matchMedia('(max-width: 700px)').matches;
+    footerNavs.forEach(function (nav) {
+      var trigger = nav.querySelector('.footer-accordion-trigger');
+      if (!trigger) return;
+      if (!mobile) {
+        nav.classList.remove('is-open');
+        trigger.setAttribute('aria-expanded', 'true');
+      } else {
+        nav.classList.remove('is-open');
+        trigger.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+  syncFooterAccordions();
+  window.addEventListener('resize', syncFooterAccordions, { passive: true });
+})();
+
+/* Mark the current header navigation link so active-page blue is reliable */
+(function () {
+  var path = window.location.pathname.replace(/\/+$/, '');
+  if (!path || path === '') path = '/';
+  if (/\/index\.html$/i.test(path)) path = path.replace(/\/index\.html$/i, '');
+  var links = document.querySelectorAll('header .main-nav a[href]');
+  links.forEach(function (link) {
+    try {
+      var target = new URL(link.getAttribute('href'), window.location.href).pathname.replace(/\/+$/, '');
+      if (/\/index\.html$/i.test(target)) target = target.replace(/\/index\.html$/i, '');
+      if (target === path && path !== '') {
+        link.classList.add('active');
+        link.setAttribute('aria-current', 'page');
+      } else {
+        link.classList.remove('active');
+        link.removeAttribute('aria-current');
+      }
+    } catch (e) {}
+  });
+})();

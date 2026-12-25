@@ -708,3 +708,433 @@ section.container > .grid{
 .btn .fa-solid,.btn .fa-brands{font-size:.85em;margin-left:.3em}.icon-btn .fa-solid{font-size:1rem}.cta-fab .fa-brands{font-size:1.25rem}.ico .fa-solid{font-size:1.35rem}
 .stars .fa-solid,.fa-stack-stars .fa-solid{margin-right:2px}.fa-stack-stars{display:inline-flex;gap:2px}
 .social-links a .fa-brands{margin-right:7px}
+
+/* =========================================================
+   INFLUXYN NAVIGATION — TYPOGRAPHY ONLY
+   Hover and current page are indicated by weight only.
+   No background, border, underline, or color change.
+   ========================================================= */
+.main-nav a,
+.main-nav a.nv,
+.main-nav a:link,
+.main-nav a:visited {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  color: inherit !important;
+  font-weight: 600 !important;
+  outline: none;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible,
+.main-nav a.active,
+.main-nav a.nv:hover,
+.main-nav a.nv:focus-visible,
+.main-nav a.nv.active {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  color: inherit !important;
+  font-weight: 800 !important;
+}
+
+.main-nav a::before,
+.main-nav a::after,
+.main-nav a.nv::before,
+.main-nav a.nv::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* =========================================================
+   FINAL DESIGN UPDATE — NO SCROLL ANIMATIONS
+   ========================================================= */
+html { scroll-behavior: auto !important; }
+.reveal, .reveal.in,
+.reveal:nth-child(odd), .reveal:nth-child(odd).in,
+.grid .reveal, .grid .reveal.in,
+.grid .reveal:nth-child(odd), .grid .reveal:nth-child(odd).in,
+.ix-a, .ix-a.ix-in, html.ix-on .ix-a,
+html.ix-on .ix-a.ix-up, html.ix-on .ix-a.ix-left,
+html.ix-on .ix-a.ix-right, html.ix-on .ix-a.ix-zoom {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+  transition: none !important;
+  animation: none !important;
+  will-change: auto !important;
+}
+html.ix-ready header { animation: none !important; }
+#ixPageOut { display: none !important; }
+.ixcur { animation: none !important; }
+
+/* Header links: blue text on hover and current page only */
+.main-nav a:hover,
+.main-nav a:focus-visible,
+.main-nav a.active,
+.main-nav a.nv:hover,
+.main-nav a.nv:focus-visible,
+.main-nav a.nv.active {
+  color: var(--ix-blue, #3d8fc4) !important;
+  font-weight: 800 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+}
+.main-nav a::before,
+.main-nav a::after,
+.main-nav a.nv::before,
+.main-nav a.nv::after { display: none !important; content: none !important; }
+
+/* Footer brand emphasis */
+.footer-bottom strong { font-weight: 800 !important; }
+
+/* Google review link in footer */
+.footer-review-wrap{display:flex;justify-content:flex-start;padding:0 0 24px}
+.footer-review{display:inline-flex;max-width:270px;width:100%;line-height:0;overflow:hidden;border-radius:10px}
+.footer-review img{display:block;width:100%;height:auto;object-fit:contain}
+.footer-review:focus-visible{outline:2px solid var(--ix-blue-2,#3d8fc4);outline-offset:4px}
+
+/* Improve mobile reading size while retaining the oversized editorial hero */
+@media(max-width:600px){
+  body{font-size:16px}
+  p, .card p, .footer-main p, .footer-main a:not(.brand), .footer-bottom,
+  .about-copy, .service-copy, .page-intro p, .faq p{
+    font-size:16px !important;
+    line-height:1.7 !important;
+  }
+  .hero p.lead{font-size:18px !important;line-height:1.65 !important}
+  .sec-head p, .section-intro{font-size:17px !important;line-height:1.65 !important}
+  .card h3{font-size:21px !important;line-height:1.3 !important}
+  .main-nav a.nv{font-size:18px !important}
+  .footer-main h4{font-size:16px !important}
+  .footer-bottom{font-size:13px !important}
+  .footer-review-wrap{padding-bottom:20px}
+  .footer-review{max-width:230px}
+}
+@media(max-width:380px){
+  p,.card p,.footer-main p,.footer-main a:not(.brand){font-size:15.5px !important}
+  .hero p.lead{font-size:17px !important}
+}
+
+/* Footer Google review banner — aligned with the brand column */
+.site-footer .footer-review-wrap{
+  width:min(100% - 40px,1280px);
+  margin:18px auto 22px;
+  padding:0;
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+}
+.site-footer .footer-review{
+  display:inline-flex;
+  width:176px;
+  max-width:100%;
+  line-height:0;
+  overflow:hidden;
+  border-radius:7px;
+}
+.site-footer .footer-review img{
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:contain;
+}
+@media(max-width:900px){
+  .site-footer .footer-review-wrap{width: min(100% - 40px,720px);margin:16px auto 20px}
+  .site-footer .footer-review{width:166px}
+}
+@media(max-width:600px){
+  .site-footer .footer-review-wrap{width:calc(100% - 36px);margin:14px auto 18px}
+  .site-footer .footer-review{width:150px}
+}
+
+/* =========================================================
+   MOBILE TYPOGRAPHY OPTIMISATION
+   Balanced type scale, readable body copy, controlled headings.
+   ========================================================= */
+@media (max-width: 760px) {
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+  body {
+    font-size: 16px !important;
+    line-height: 1.65 !important;
+    letter-spacing: -0.012em;
+  }
+
+  h1, .hero h1 {
+    font-size: clamp(42px, 10.8vw, 62px) !important;
+    line-height: .98 !important;
+    letter-spacing: -.045em !important;
+    overflow-wrap: normal;
+  }
+
+  h2, .sec-head h2, .page-hero h1 {
+    font-size: clamp(32px, 8.2vw, 48px) !important;
+    line-height: 1.04 !important;
+    letter-spacing: -.035em !important;
+  }
+
+  h3, .card h3 {
+    font-size: clamp(19px, 5vw, 23px) !important;
+    line-height: 1.25 !important;
+    letter-spacing: -.025em !important;
+  }
+
+  h4, .footer-main h4 {
+    font-size: 15px !important;
+    line-height: 1.35 !important;
+  }
+
+  p, li, .card p, .hero p.lead, .sec-head p,
+  .section-intro, .page-intro p, .about-copy,
+  .service-copy, .faq p {
+    font-size: 15.5px !important;
+    line-height: 1.7 !important;
+  }
+
+  .hero p.lead, .sec-head p, .section-intro {
+    font-size: 16px !important;
+    line-height: 1.65 !important;
+  }
+
+  .btn, button, input, select, textarea {
+    font-size: 15px !important;
+  }
+
+  .btn { min-height: 46px; }
+
+  .main-nav a, .main-nav a.nv {
+    font-size: 17px !important;
+    line-height: 1.35 !important;
+  }
+
+  .stat b { font-size: 20px !important; }
+  .stat span, .card .meta { font-size: 12px !important; line-height: 1.45 !important; }
+
+  .footer-main p, .footer-main a:not(.brand) {
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+  }
+  .footer-bottom {
+    font-size: 12px !important;
+    line-height: 1.55 !important;
+  }
+}
+
+@media (max-width: 420px) {
+  body { font-size: 15.5px !important; }
+
+  h1, .hero h1 {
+    font-size: clamp(38px, 10.2vw, 48px) !important;
+    line-height: 1 !important;
+  }
+
+  h2, .sec-head h2, .page-hero h1 {
+    font-size: clamp(29px, 8vw, 36px) !important;
+    line-height: 1.08 !important;
+  }
+
+  h3, .card h3 { font-size: 19px !important; }
+
+  p, li, .card p, .hero p.lead, .sec-head p,
+  .section-intro, .page-intro p {
+    font-size: 15px !important;
+    line-height: 1.68 !important;
+  }
+
+  .hero p.lead, .sec-head p, .section-intro {
+    font-size: 15.5px !important;
+  }
+
+  .main-nav a, .main-nav a.nv { font-size: 16px !important; }
+  .btn, button { font-size: 14px !important; }
+}
+
+@media (max-width: 360px) {
+  h1, .hero h1 { font-size: 37px !important; }
+  h2, .sec-head h2, .page-hero h1 { font-size: 28px !important; }
+  p, li, .card p { font-size: 14.5px !important; }
+}
+
+/* =========================================================
+   MOBILE OVERLAP FIX — FLOATING CONTROLS + HERO UNDERLINE
+   ========================================================= */
+@media (max-width: 760px) {
+  /* Keep scroll-to-top separate from the chatbot/WhatsApp control */
+  .to-top {
+    left: auto !important;
+    right: 84px !important;
+    bottom: calc(18px + env(safe-area-inset-bottom, 0px)) !important;
+    z-index: 89 !important;
+  }
+
+  /* Add enough vertical breathing room to the oversized hero */
+  .hero h1 {
+    line-height: 1.12 !important;
+    padding-bottom: .12em !important;
+  }
+
+  /* Use a true underline with an offset, rather than a background stripe
+     that can collide with glyphs or the next wrapped line. */
+  .hero h1 span {
+    background: none !important;
+    background-image: none !important;
+    text-decoration-line: underline !important;
+    text-decoration-color: var(--accent2, #3d8fc4) !important;
+    text-decoration-thickness: .075em !important;
+    text-underline-offset: .12em !important;
+    text-decoration-skip-ink: auto !important;
+    padding-bottom: .04em !important;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+}
+
+@media (max-width: 420px) {
+  .to-top {
+    right: 78px !important;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+  .hero h1 { line-height: 1.14 !important; }
+  .hero h1 span { text-underline-offset: .13em !important; }
+}
+
+/* INFLUXYN display typography — Malinton Black for primary headings */
+@font-face {
+  font-family: "Malinton Black";
+  src: url("./assets/MalintonTrialVersion-Black.otf") format("opentype");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+h1, h2,
+.hero h1,
+.page-hero h1,
+.sec-head h2 {
+  font-family: "Malinton Black", "Inter Tight", "Inter", sans-serif !important;
+  font-weight: 900 !important;
+  letter-spacing: -.035em !important;
+}
+
+/* Scroll-to-top sits directly ABOVE the AI chatbot button */
+.to-top {
+  left: auto !important;
+  right: 18px !important;
+  bottom: calc(18px + 56px + 12px + env(safe-area-inset-bottom, 0px)) !important;
+  z-index: 91 !important;
+}
+@media (max-width: 620px) {
+  .to-top {
+    left: auto !important;
+    right: 14px !important;
+    bottom: calc(14px + 52px + 10px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
+
+/* Malinton Black display font on all primary heading levels */
+h1, h2, h3,
+.hero h1,
+.page-hero h1,
+.sec-head h2,
+.card h3,
+.footer-main h4 {
+  font-family: "Malinton Black", "Inter Tight", "Inter", sans-serif !important;
+  font-weight: 900 !important;
+}
+
+/* Mobile-only footer accordions */
+.footer-accordion-trigger {
+  display: none;
+}
+.footer-accordion-panel {
+  display: contents;
+}
+@media (max-width: 700px) {
+  .site-footer .footer-main nav {
+    border-top: 1px solid var(--line);
+    padding: 0 !important;
+    margin: 0;
+  }
+  .site-footer .footer-main nav .footer-accordion-trigger {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 17px 0;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-family: "Malinton Black", "Inter Tight", "Inter", sans-serif;
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: .04em;
+    text-align: left;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .site-footer .footer-main nav .footer-accordion-trigger i {
+    font-size: 12px;
+    color: var(--muted);
+    transition: transform .2s ease;
+  }
+  .site-footer .footer-main nav.is-open .footer-accordion-trigger i {
+    transform: rotate(180deg);
+  }
+  .site-footer .footer-main nav .footer-accordion-panel {
+    display: none;
+    padding: 0 0 14px;
+  }
+  .site-footer .footer-main nav.is-open .footer-accordion-panel {
+    display: block;
+  }
+  .site-footer .footer-main nav .footer-accordion-panel > a {
+    display: block;
+    padding: 8px 0;
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+  }
+  .site-footer .footer-main nav .footer-accordion-panel .social-links {
+    display: flex;
+    margin-top: 12px;
+  }
+}
+@media (min-width: 701px) {
+  .site-footer .footer-main nav .footer-accordion-trigger {
+    display: none;
+  }
+  .site-footer .footer-main nav .footer-accordion-panel {
+    display: contents !important;
+  }
+}
+
+/* Navigation hover/current page — visible blue on both themes */
+header .main-nav a:hover,
+header .main-nav a:focus-visible,
+header .main-nav a.active,
+header .main-nav a.nv:hover,
+header .main-nav a.nv:focus-visible,
+header .main-nav a.nv.active,
+header .main-nav a[aria-current="page"] {
+  color: #3D8FC4 !important;
+  -webkit-text-fill-color: #3D8FC4 !important;
+  font-weight: 800 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+}
+header .main-nav a::before,
+header .main-nav a::after {
+  display: none !important;
+  content: none !important;
+}

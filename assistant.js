@@ -81,7 +81,7 @@
       a: 'INFLUXYN offers a free consultation and custom quote if your project does not fit a standard plan. You can request a consultation through the <a href="/contact/">contact form</a> or <a href="' + WA + '?text=Hi%20INFLUXYN" target="_blank" rel="noopener">WhatsApp</a>. The website says the team aims to respond within 24 hours.' },
 
     { k: ['contact', 'phone', 'call', 'number', 'email', 'mail', 'whatsapp', 'reach', 'talk to', 'speak', 'human', 'person'],
-      a: '<b>Contact INFLUXYN</b><br>📞 <a href="tel:+94750348396">+94 75 034 8396</a><br>✉️ <a href="mailto:yagiinfluxsolutions@gmail.com">yagiinfluxsolutions@gmail.com</a><br>💬 <a href="' + WA + '?text=Hi%20INFLUXYN" target="_blank" rel="noopener">WhatsApp us</a><br>Or use the <a href="/contact/">contact form</a>. The team aims to respond within 24 hours.' },
+      a: '<b>Contact INFLUXYN</b><br>📞 <a href="tel:+94750348396">+94 75 034 8396</a><br>✉️ <a href="mailto:influxyn@gmail.com">influxyn@gmail.com</a><br>💬 <a href="' + WA + '?text=Hi%20INFLUXYN" target="_blank" rel="noopener">WhatsApp us</a><br>Or use the <a href="/contact/">contact form</a>. The team aims to respond within 24 hours.' },
 
     { k: ['hours', 'open', 'opening', 'closed', 'office hours', 'working hours', 'sunday', 'saturday'],
       a: '<b>Business hours (Sri Lanka Time, UTC+5:30)</b><br>Monday–Thursday: 9:00 AM–6:00 PM<br>Friday: 9:00 AM–5:00 PM<br>Saturday: 10:00 AM–2:00 PM<br>Sunday: Closed.' },
@@ -163,7 +163,7 @@
     {"id": "photos", "k": ["event photo sharing", "event photos", "wedding photo sharing", "photo gallery demo", "guest photo upload", "photo sharing price", "event gallery"], "a": "<b>Event Photo Sharing</b><br>Guests upload and view photos in a shared event gallery.<br><a href=\"https://es.influxyn.online/\" target=\"_blank\" rel=\"noopener\">Open live project</a><br>Ask the team to confirm event-specific pricing, access controls and storage. <a href=\"/contact/\">Request a free consultation</a>"},
     {"id": "democall", "k": ["demo call", "book demo", "request demo", "free demo", "video call", "schedule meeting", "book meeting"], "a": "Request a free 20–30 minute phone or video call to explore relevant examples. Share your business type, intended features and preferred meeting time through our contact page. <a href=\"/contact/\">Request a free consultation</a>"},
     {"id": "supporttech", "k": ["website not working", "website down", "technical support", "report bug", "site broken", "login issue", "error message", "site not loading"], "a": "For technical assistance, send the website address, the affected page, a description of the issue and a screenshot if available. Avoid sending passwords or customer data. The team can assess the issue under your support agreement. <a href=\"/help/\">Help center</a> · <a href=\"/contact/\">Request a free consultation</a>"},
-    {"id": "privacydata", "k": ["delete my data", "personal information", "privacy policy", "data protection", "cookies", "confidentiality", "data retention"], "a": "Our Privacy Policy explains data collection, cookies, third-party services and retention. You can request access, correction or deletion of your personal information by emailing <a href=\"mailto:yagiinfluxsolutions@gmail.com\">the team</a>. <a href=\"/privacy/\">Privacy Policy</a>."},
+    {"id": "privacydata", "k": ["delete my data", "personal information", "privacy policy", "data protection", "cookies", "confidentiality", "data retention"], "a": "Our Privacy Policy explains data collection, cookies, third-party services and retention. You can request access, correction or deletion of your personal information by emailing <a href=\"mailto:influxyn@gmail.com\">the team</a>. <a href=\"/privacy/\">Privacy Policy</a>."},
     {"id": "reviews", "k": ["reviews", "testimonials", "customer feedback", "client reviews", "social proof", "ratings"], "a": "Read published customer testimonials from Deep Sri Lanka, KND Foods and Fairy’s Educational on our <a href=\"/community/\">Community page</a>. You can also explore completed work in our <a href=\"/projects/\">portfolio</a>."},
     {"id": "social", "k": ["social links", "follow us", "facebook page", "instagram page", "tiktok page", "linkedin page", "community"], "a": "Connect with INFLUXYN through Facebook, LinkedIn, Instagram, TikTok and WhatsApp. Our <a href=\"/community/\">Community page</a> contains social links and client testimonials."},
     {"id": "careers", "k": ["job vacancy", "job vacancies", "career", "careers", "internship", "hiring", "freelance job", "apply for job"], "a": "There is no confirmed current vacancy in the supplied website pages. For career or collaboration enquiries, share your CV or portfolio through the <a href=\"/contact/\">contact page</a>."},
@@ -250,10 +250,10 @@
   /* ---------- UI ---------- */
   var CSS = '#ixAI,#ixAI *{box-sizing:border-box}' +
     '#ixAI{position:fixed;left:18px;bottom:18px;z-index:96;font-family:Inter,Arial,sans-serif;--ai-blue:#3d8fc4;--ai-navy:#1b2f4b}' +
-    '#ixAI .ai-fab{display:flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 16px;border:0;border-radius:999px;background:var(--ai-navy);color:#fff;font:600 14px Inter,Arial,sans-serif;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.28);transition:transform .2s ease}' +
+    '#ixAI .ai-fab{display:flex;align-items:center;justify-content:center;width:54px;height:54px;padding:0;border:0;border-radius:50%;background:var(--ai-navy);color:#fff;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.28);transition:transform .2s ease}' +
     '#ixAI .ai-fab:hover{transform:translateY(-2px)}' +
     '#ixAI .ai-fab svg{color:var(--ai-blue);flex-shrink:0}' +
-    '#ixAI .ai-fab .ai-dot{width:9px;height:9px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 3px rgba(46,204,113,.25)}' +
+    '#ixAI .ai-fab .ai-dot{display:none}' +
     '#ixAI .ai-panel{position:absolute;left:0;bottom:70px;width:min(370px,calc(100vw - 28px));height:min(540px,calc(100vh - 110px));display:flex;flex-direction:column;background:var(--surface,#fff);color:var(--ink,#0b1424);border:1px solid var(--line,#dfe6ef);border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.35);overflow:hidden;opacity:0;visibility:hidden;transform:translateY(14px) scale(.98);transform-origin:bottom left;transition:opacity .22s,transform .22s,visibility .22s}' +
     '#ixAI.open .ai-panel{opacity:1;visibility:visible;transform:none}' +
     '#ixAI .ai-head{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--ai-navy);color:#fff;flex-shrink:0}' +
@@ -276,7 +276,7 @@
     '#ixAI .ai-form button{width:42px;height:42px;border:0;border-radius:50%;background:var(--ai-blue);color:#fff;font-size:15px;cursor:pointer;flex-shrink:0}' +
     '@keyframes aiIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}' +
     '@keyframes aiDot{0%,80%,100%{opacity:.3;transform:scale(.8)}40%{opacity:1;transform:scale(1)}}' +
-    '@media (max-width:480px){#ixAI{left:12px;bottom:12px}#ixAI .ai-fab span.ai-lbl{display:none}#ixAI .ai-fab{width:52px;height:52px;padding:0;justify-content:center}#ixAI .ai-fab .ai-dot{display:none}#ixAI .ai-panel{bottom:64px}}';
+    '#ixAI .ai-fab span.ai-lbl{display:none}#ixAI .ai-fab{width:54px;height:54px;padding:0;justify-content:center}#ixAI .ai-fab .ai-dot{display:none}@media (max-width:480px){#ixAI{left:12px;bottom:12px}#ixAI .ai-panel{bottom:64px}}';
 
   function init() {
     if (document.getElementById('ixAI')) return;
@@ -290,7 +290,7 @@
         '<div class="ai-log" aria-live="polite"></div><div class="ai-chips"></div>' +
         '<form class="ai-form" autocomplete="off"><input type="text" maxlength="500" placeholder="Type your question…" aria-label="Your question"><button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button></form>' +
       '</div>' +
-      '<button type="button" class="ai-fab" aria-label="Open chat assistant" aria-expanded="false"><span class="ai-dot"></span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg><span class="ai-lbl">Ask us</span></button>';
+      '<button type="button" class="ai-fab" aria-label="Open chat assistant" aria-expanded="false"><span class="ai-dot"></span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 8V4M9 13h.01M15 13h.01M8 19v2M16 19v2"/></svg></button>';
     document.body.appendChild(root);
 
     var panel = root.querySelector('.ai-panel'), log = root.querySelector('.ai-log'), chips = root.querySelector('.ai-chips'),

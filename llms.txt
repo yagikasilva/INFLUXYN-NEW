@@ -3,7 +3,7 @@
 > INFLUXYN by YAGI Influx Solutions is a Colombo, Sri Lanka digital agency: web development, AI automation, video production, branding, UI/UX design, digital marketing and POS applications. Plans from Rs. 15,000 with free hosting and domain.
 
 Home: https://influxyn.com/
-Contact: yagiinfluxsolutions@gmail.com, +94 75 034 8396
+Contact: influxyn@gmail.com, +94 75 034 8396
 
 ## Services
 - [Web Development](https://influxyn.com/services/web-development/): Fast, SEO-ready websites, e-commerce stores and web apps built with WordPress, WooCommerce, React and Firebase.
