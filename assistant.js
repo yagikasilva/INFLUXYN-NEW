@@ -1,4 +1,3 @@
-
 /* INFLUXYN site assistant — left-side chat box. Answers common questions from the site's own content.
    Edit the INTENTS list below to change or add answers. */
 (function () {
