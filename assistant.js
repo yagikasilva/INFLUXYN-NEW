@@ -10,9 +10,24 @@
   /* ---------- knowledge base: grounded in the website pages ---------- */
   var INTENTS = [
     { k: ['hi', 'hello', 'hey', 'hola', 'good morning', 'good evening', 'ayubowan'], greet: true,
-      a: 'Hi! 👋 Welcome to INFLUXYN. I can help you explore our services, website plans, add-ons, project timelines, payment process and live demos. I use information from our website; custom requirements are confirmed by our team. What are you planning to build?' },
+      a: 'Hi! 👋 Welcome to INFLUXYN. I can help you explore our services, website plans, add-ons, project timelines, payment process, live demos and free business tools. I use information from our website; custom requirements are confirmed by our team. What are you planning to build?' },
     { k: ['thanks', 'thank you', 'thx', 'great', 'ok thanks'], thanks: true,
       a: 'You’re welcome! 😊 If you have a project in mind, I can help you find the right service or plan.' },
+
+    { k: ['business tools', 'tools', 'free tools', 'toolkit', 'website tools', 'business toolkit'],
+      a: '<b>INFLUXYN Business Tools</b><br>Use our free tools to plan your next digital project:<br>• <a href="/tools/website-estimator.html">Website Budget Estimator</a> – get an indicative website project estimate in LKR.<br>• <a href="/tools/project-brief.html">Project Brief Builder</a> – prepare a clear project brief to share with our team.<br>• <a href="/tools/content-planner.html">Website Content Planner</a> – choose the pages your website needs and generate a content plan.<br><br><a href="/tools/">Open all Business Tools</a>.' },
+
+    { k: ['website estimator', 'budget estimator', 'estimate website', 'website estimate', 'website budget', 'calculate website cost', 'website calculator'],
+      a: 'Use the <a href="/tools/website-estimator.html">Website Budget Estimator</a> to select your website type, approximate number of pages, content preparation and additional features. It provides an indicative estimate in Sri Lankan rupees; the final quote is confirmed after consultation. You can send the estimate to INFLUXYN through WhatsApp from the result section.' },
+
+    { k: ['project brief', 'brief builder', 'project requirements', 'write project brief', 'project scope'],
+      a: 'The <a href="/tools/project-brief.html">Project Brief Builder</a> helps you organise your business name, project type, main goal, target audience, preferred launch date, budget and required features. Generate the brief, then copy it or share it with INFLUXYN through WhatsApp.' },
+
+    { k: ['content planner', 'website content', 'website pages', 'plan website', 'pages needed', 'site structure'],
+      a: 'Use the <a href="/tools/content-planner.html">Website Content Planner</a> to choose the pages your website needs, define its goal and audience, and note any special sections or integrations. Generate a content plan and share it with your team or INFLUXYN.' },
+
+    { k: ['send on whatsapp', 'share whatsapp', 'whatsapp estimate', 'whatsapp brief', 'whatsapp plan'],
+      a: 'You can share generated results directly with INFLUXYN using the green WhatsApp sharing button shown after generating an estimate, project brief or content plan. It opens WhatsApp with the generated details ready to send. You can also <a href="' + WA + '?text=Hi%20INFLUXYN%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">message INFLUXYN directly</a>.' },
 
     { k: ['price', 'pricing', 'cost', 'how much', 'plan', 'plans', 'package', 'packages', 'rate', 'rates', 'charge', 'fee', 'budget', 'cheap', 'website cost', 'prices', 'price list', 'quotation price', 'lkr pricing', 'sri lankan rupees', 'how much for website', 'website pricing'],
       a: '<b>Website development plans</b><br>• <b>Basic – Rs. 15,000 / $45:</b> 1 page, responsive design, basic SEO, contact form and 1 month support.<br>• <b>Professional – Rs. 35,000 / $105:</b> 5–10 pages, custom design, advanced SEO, blog and social integrations, analytics and 3 months support.<br>• <b>Business – Rs. 80,000 / $240:</b> unlimited pages, e-commerce for up to 50 products, payment gateway integration, priority support and 6 months support.<br>• <b>Enterprise – Rs. 120,000 / $360:</b> large custom solutions, unlimited e-commerce / multi-vendor marketplace, custom development, dedicated manager and 12 months support.<br><br><b>All plans include free hosting and domain.</b> The listed price is for the full build, with no hidden setup fees. <a href="/pricing/">Compare plans</a>.' },
@@ -175,7 +190,7 @@
     {"id": "kanddGroup", "k": ["k&d group", "k and d group", "k and d group of companies", "k&d group of companies", "knd group", "kandd group", "kanddgroup.lk", "kanddgroup", "kd group"], "a": "<b>K&amp;D Group of Companies</b> — a corporate website presenting the group and its business profile. <a href=\"https://kanddgroup.lk/\" target=\"_blank\" rel=\"noopener\">Visit K&amp;D Group of Companies</a> · <a href=\"/projects/\">View portfolio</a>."}
   ];
 
-  var CHIPS = ['Pricing', 'USD pricing', 'Compare plans', 'Services', 'Website timeline', 'Live demos', 'Payment methods', 'Contact'];
+  var CHIPS = ['Pricing', 'Business tools', 'Website estimator', 'Project brief', 'Content planner', 'Services', 'Website timeline', 'Contact'];
   var FALLBACK = 'I\'m not certain based on the information published on our website. For an accurate answer, please message the team — <a href="' + WA + '?text=" target="_blank" rel="noopener" data-wa>ask on WhatsApp</a> or use the <a href="/contact/">contact form</a>. You can also ask about website plans, e-commerce, AI chatbots, SEO, branding, POS systems, timelines or live demos.';
 
   /* ---------- matching ---------- */
